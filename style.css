@@ -75,6 +75,24 @@ nav ul li a:hover {
     color: var(--accent-color);
 }
 
+button#theme-toggle {
+    background: transparent;
+    color: var(--light-color);
+    border: 2px solid var(--light-color);
+    border-radius: var(--card-radius);
+    padding: 6px 14px;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+button#theme-toggle:hover {
+    color: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
 section#intro {
     background-color: var(--primary-color);
     color: var(--light-color);
